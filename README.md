@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0643-maximum-average-subarray-i](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0724-find-pivot-index) |
 | [0896-monotonic-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0896-monotonic-array) |
+| [0941-valid-mountain-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0941-valid-mountain-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0977-squares-of-a-sorted-array) |
 ## Bit Manipulation
 |  |
