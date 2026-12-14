@@ -20,12 +20,7 @@ A collection of LeetCode questions to ace the coding interview!
 
 
 
-## Math
-|  |
-| ------- |
-| [0009-palindrome-number](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0009-palindrome-number) |
-| [0066-plus-one](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0066-plus-one) |
-| [0268-missing-number](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0268-missing-number) |
+
 
 
 
@@ -97,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0896-monotonic-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0896-monotonic-array) |
 | [0941-valid-mountain-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0941-valid-mountain-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0977-squares-of-a-sorted-array) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -141,4 +137,11 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0643-maximum-average-subarray-i) |
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0009-palindrome-number) |
+| [0066-plus-one](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0066-plus-one) |
+| [0268-missing-number](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0268-missing-number) |
+| [1295-find-numbers-with-even-number-of-digits](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 <!---LeetCode Topics End-->
