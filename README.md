@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0844-backspace-string-compare](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1441-build-an-array-with-stack-operations](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1441-build-an-array-with-stack-operations) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2390-removing-stars-from-a-string](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/2390-removing-stars-from-a-string) |
 ## Two Pointers
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0682-baseball-game](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0844-backspace-string-compare) |
+| [1441-build-an-array-with-stack-operations](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1441-build-an-array-with-stack-operations) |
 | [2390-removing-stars-from-a-string](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/2390-removing-stars-from-a-string) |
 ## Array
 |  |
@@ -102,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1431-kids-with-the-greatest-number-of-candies) |
+| [1441-build-an-array-with-stack-operations](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1441-build-an-array-with-stack-operations) |
 | [1470-shuffle-the-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1470-shuffle-the-array) |
 | [1480-running-sum-of-1d-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1672-richest-customer-wealth) |
