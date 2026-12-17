@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1021-remove-outermost-parentheses](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1441-build-an-array-with-stack-operations](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1441-build-an-array-with-stack-operations) |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1544-make-the-string-great](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1544-make-the-string-great) |
 | [1598-crawler-log-folder](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1598-crawler-log-folder) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1441-build-an-array-with-stack-operations](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1441-build-an-array-with-stack-operations) |
 | [1470-shuffle-the-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1470-shuffle-the-array) |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1480-running-sum-of-1d-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1598-crawler-log-folder](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1598-crawler-log-folder) |
 | [1672-richest-customer-wealth](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1672-richest-customer-wealth) |
@@ -182,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0496-next-greater-element-i) |
+| [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Bracket Sequences
 |  |
 | ------- |
