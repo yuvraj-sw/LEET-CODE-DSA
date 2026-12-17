@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0020-valid-parentheses](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0020-valid-parentheses) |
 | [0155-min-stack](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0155-min-stack) |
 | [0496-next-greater-element-i](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0496-next-greater-element-i) |
+| [0682-baseball-game](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0844-backspace-string-compare) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2390-removing-stars-from-a-string](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/2390-removing-stars-from-a-string) |
@@ -64,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Simulation
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0844-backspace-string-compare) |
 | [2390-removing-stars-from-a-string](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/2390-removing-stars-from-a-string) |
 ## Array
@@ -88,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0496-next-greater-element-i](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0496-next-greater-element-i) |
 | [0605-can-place-flowers](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0643-maximum-average-subarray-i) |
+| [0682-baseball-game](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0724-find-pivot-index) |
 | [0896-monotonic-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0896-monotonic-array) |
 | [0941-valid-mountain-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0941-valid-mountain-array) |
