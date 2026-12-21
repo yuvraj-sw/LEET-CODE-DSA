@@ -180,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0009-palindrome-number](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0268-missing-number) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Prefix Sum
@@ -234,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0160-intersection-of-two-linked-lists](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0237-delete-node-in-a-linked-list](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0237-delete-node-in-a-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0876-middle-of-the-linked-list) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
