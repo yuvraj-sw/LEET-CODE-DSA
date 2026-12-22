@@ -25,10 +25,7 @@ A collection of LeetCode questions to ace the coding interview!
 
 
 
-## Binary Search
-|  |
-| ------- |
-| [0268-missing-number](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0268-missing-number) |
+
 
 
 
@@ -121,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1200-minimum-absolute-difference](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1200-minimum-absolute-difference) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1299-replace-elements-with-greatest-element-on-right-side](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1299-replace-elements-with-greatest-element-on-right-side) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1441-build-an-array-with-stack-operations](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1441-build-an-array-with-stack-operations) |
 | [1470-shuffle-the-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1470-shuffle-the-array) |
@@ -163,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0977-squares-of-a-sorted-array](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1122-relative-sort-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1122-relative-sort-array) |
 | [1200-minimum-absolute-difference](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1200-minimum-absolute-difference) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Counting
 |  |
 | ------- |
@@ -198,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Matrix
 |  |
 | ------- |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1672-richest-customer-wealth](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1672-richest-customer-wealth) |
 ## Design
 |  |
@@ -263,4 +263,13 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [1122-relative-sort-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1122-relative-sort-array) |
+## Binary Search
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0268-missing-number) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 <!---LeetCode Topics End-->
