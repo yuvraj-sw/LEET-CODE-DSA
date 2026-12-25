@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0496-next-greater-element-i](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0496-next-greater-element-i) |
 | [0605-can-place-flowers](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0605-can-place-flowers) |
 | [0643-maximum-average-subarray-i](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0643-maximum-average-subarray-i) |
+| [0645-set-mismatch](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0645-set-mismatch) |
 | [0682-baseball-game](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0724-find-pivot-index) |
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0136-single-number](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0268-missing-number) |
+| [0645-set-mismatch](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0645-set-mismatch) |
 ## Hash Table
 |  |
 | ------- |
@@ -153,6 +155,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0268-missing-number](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0496-next-greater-element-i) |
+| [0645-set-mismatch](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0645-set-mismatch) |
 | [1122-relative-sort-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1122-relative-sort-array) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1636-sort-array-by-increasing-frequency) |
 ## Divide and Conquer
@@ -167,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0169-majority-element](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0268-missing-number) |
+| [0645-set-mismatch](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0645-set-mismatch) |
 | [0977-squares-of-a-sorted-array](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1122-relative-sort-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1122-relative-sort-array) |
 | [1200-minimum-absolute-difference](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1200-minimum-absolute-difference) |
