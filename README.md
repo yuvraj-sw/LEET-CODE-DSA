@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1823-find-the-winner-of-the-circular-game](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1929-concatenation-of-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1929-concatenation-of-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/2073-time-needed-to-buy-tickets) |
+| [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -174,10 +175,12 @@ A collection of LeetCode questions to ace the coding interview!
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1636-sort-array-by-increasing-frequency) |
+| [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 ## Counting
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0169-majority-element) |
+| [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 ## Dynamic Programming
 |  |
 | ------- |
