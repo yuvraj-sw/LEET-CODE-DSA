@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0001-two-sum](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0027-remove-element) |
+| [0035-search-insert-position](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0066-plus-one) |
 | [0075-sort-colors](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0088-merge-sorted-array) |
@@ -285,6 +286,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0035-search-insert-position) |
 | [0268-missing-number](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0704-binary-search) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
