@@ -1,34 +1,10 @@
+# LeetCode DSA
 
-# LEET-CODE-DSA
-A collection of LeetCode questions to ace the coding interview! 
+My LeetCode solutions, mainly in C++, with one folder per problem.
 
-## 📊 Quick Dashboard
+![Solved](https://img.shields.io/badge/Solved-71-blue?style=flat-square&logo=leetcode) ![Goal](https://img.shields.io/badge/Goal-150-orange?style=flat-square)
 
-![Total Solved](https://img.shields.io/badge/Questions%20Solved-71-blue?style=for-the-badge&logo=leetcode)
-![Target Goal](https://img.shields.io/badge/Target%20Goal-150-orange?style=for-the-badge)
-
-### 📈 Current Milestone
-| Goal | Progress Bar | Percentage |
-| :--- | :--- | :--- |
-| **Interview Prep** | ![Progress](https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91-brightgreen?style=flat) | **47.33%** |
-
----
-
-
-
-# LeetCode Topics
-
-
-
-
-
-
-
-
-
-
-
-
+Browse by topic below.
 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
