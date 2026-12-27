@@ -185,6 +185,7 @@ Browse by topic below.
 | [0066-plus-one](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0268-missing-number) |
+| [0367-valid-perfect-square](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0367-valid-perfect-square) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -269,6 +270,7 @@ Browse by topic below.
 | [0069-sqrtx](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0268-missing-number) |
 | [0278-first-bad-version](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0278-first-bad-version) |
+| [0367-valid-perfect-square](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0367-valid-perfect-square) |
 | [0374-guess-number-higher-or-lower](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0704-binary-search) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
