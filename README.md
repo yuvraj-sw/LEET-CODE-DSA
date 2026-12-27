@@ -4,13 +4,13 @@ A collection of LeetCode questions to ace the coding interview!
 
 ## 📊 Quick Dashboard
 
-![Total Solved](https://img.shields.io/badge/Questions%20Solved-60-blue?style=for-the-badge&logo=leetcode)
+![Total Solved](https://img.shields.io/badge/Questions%20Solved-71-blue?style=for-the-badge&logo=leetcode)
 ![Target Goal](https://img.shields.io/badge/Target%20Goal-150-orange?style=for-the-badge)
 
 ### 📈 Current Milestone
 | Goal | Progress Bar | Percentage |
 | :--- | :--- | :--- |
-| **Interview Prep** | ![Progress](https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91-brightgreen?style=flat) | **40.00%** |
+| **Interview Prep** | ![Progress](https://img.shields.io/badge/%E2%96%88%E2%96%88%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91%E2%96%91-brightgreen?style=flat) | **47.33%** |
 
 ---
 
@@ -35,77 +35,77 @@ A collection of LeetCode questions to ace the coding interview!
 ## String
 |  |
 | ------- |
-| [0020-valid-parentheses](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0020-valid-parentheses) |
-| [0844-backspace-string-compare](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0844-backspace-string-compare) |
+| [0020-valid-parentheses](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0020-valid-parentheses) |
+| [0844-backspace-string-compare](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1544-make-the-string-great) |
 | [1598-crawler-log-folder](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1598-crawler-log-folder) |
-| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
-| [2390-removing-stars-from-a-string](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/2390-removing-stars-from-a-string) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [2390-removing-stars-from-a-string](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/2390-removing-stars-from-a-string) |
 ## Stack
 |  |
 | ------- |
-| [0020-valid-parentheses](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0020-valid-parentheses) |
+| [0020-valid-parentheses](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0020-valid-parentheses) |
 | [0155-min-stack](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0496-next-greater-element-i) |
 | [0682-baseball-game](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0682-baseball-game) |
-| [0844-backspace-string-compare](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0844-backspace-string-compare) |
+| [0844-backspace-string-compare](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1441-build-an-array-with-stack-operations](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1441-build-an-array-with-stack-operations) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1544-make-the-string-great](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1544-make-the-string-great) |
 | [1598-crawler-log-folder](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1598-crawler-log-folder) |
-| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
+| [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
-| [2390-removing-stars-from-a-string](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/2390-removing-stars-from-a-string) |
+| [2390-removing-stars-from-a-string](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/2390-removing-stars-from-a-string) |
 ## Two Pointers
 |  |
 | ------- |
-| [0026-remove-duplicates-from-sorted-array](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0027-remove-element) |
-| [0075-sort-colors](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0075-sort-colors) |
-| [0088-merge-sorted-array](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0088-merge-sorted-array) |
+| [0075-sort-colors](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0234-palindrome-linked-list) |
-| [0283-move-zeroes](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0283-move-zeroes) |
-| [0844-backspace-string-compare](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0844-backspace-string-compare) |
+| [0283-move-zeroes](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0283-move-zeroes) |
+| [0844-backspace-string-compare](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0876-middle-of-the-linked-list) |
-| [0977-squares-of-a-sorted-array](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0977-squares-of-a-sorted-array) |
+| [0977-squares-of-a-sorted-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0977-squares-of-a-sorted-array) |
 ## Simulation
 |  |
 | ------- |
 | [0682-baseball-game](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0682-baseball-game) |
-| [0844-backspace-string-compare](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0844-backspace-string-compare) |
+| [0844-backspace-string-compare](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0844-backspace-string-compare) |
 | [1441-build-an-array-with-stack-operations](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1441-build-an-array-with-stack-operations) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1929-concatenation-of-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1929-concatenation-of-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/2073-time-needed-to-buy-tickets) |
-| [2390-removing-stars-from-a-string](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/2390-removing-stars-from-a-string) |
+| [2390-removing-stars-from-a-string](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/2390-removing-stars-from-a-string) |
 ## Array
 |  |
 | ------- |
-| [0001-two-sum](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0001-two-sum) |
-| [0026-remove-duplicates-from-sorted-array](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0001-two-sum](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0001-two-sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0035-search-insert-position) |
-| [0066-plus-one](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0066-plus-one) |
-| [0075-sort-colors](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0075-sort-colors) |
-| [0088-merge-sorted-array](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0088-merge-sorted-array) |
-| [0118-pascals-triangle](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0118-pascals-triangle) |
-| [0119-pascals-triangle-ii](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0119-pascals-triangle-ii) |
-| [0121-best-time-to-buy-and-sell-stock](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
-| [0136-single-number](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0136-single-number) |
-| [0169-majority-element](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0169-majority-element) |
-| [0217-contains-duplicate](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0217-contains-duplicate) |
-| [0268-missing-number](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0268-missing-number) |
-| [0283-move-zeroes](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0283-move-zeroes) |
+| [0066-plus-one](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0066-plus-one) |
+| [0075-sort-colors](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0088-merge-sorted-array) |
+| [0118-pascals-triangle](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0119-pascals-triangle-ii) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0136-single-number](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0136-single-number) |
+| [0169-majority-element](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0485-max-consecutive-ones) |
@@ -115,10 +115,10 @@ A collection of LeetCode questions to ace the coding interview!
 | [0645-set-mismatch](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0645-set-mismatch) |
 | [0682-baseball-game](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0704-binary-search) |
-| [0724-find-pivot-index](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0724-find-pivot-index) |
+| [0724-find-pivot-index](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0724-find-pivot-index) |
 | [0896-monotonic-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0896-monotonic-array) |
 | [0941-valid-mountain-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0941-valid-mountain-array) |
-| [0977-squares-of-a-sorted-array](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0977-squares-of-a-sorted-array) |
+| [0977-squares-of-a-sorted-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1122-relative-sort-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1122-relative-sort-array) |
 | [1200-minimum-absolute-difference](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1200-minimum-absolute-difference) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -143,18 +143,18 @@ A collection of LeetCode questions to ace the coding interview!
 ## Bit Manipulation
 |  |
 | ------- |
-| [0136-single-number](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0136-single-number) |
-| [0268-missing-number](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0268-missing-number) |
+| [0136-single-number](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0136-single-number) |
+| [0268-missing-number](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0268-missing-number) |
 | [0645-set-mismatch](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0645-set-mismatch) |
 ## Hash Table
 |  |
 | ------- |
-| [0001-two-sum](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0001-two-sum) |
+| [0001-two-sum](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0001-two-sum) |
 | [0141-linked-list-cycle](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0160-intersection-of-two-linked-lists) |
-| [0169-majority-element](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0169-majority-element) |
-| [0217-contains-duplicate](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0217-contains-duplicate) |
-| [0268-missing-number](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0268-missing-number) |
+| [0169-majority-element](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0268-missing-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0496-next-greater-element-i) |
 | [0645-set-mismatch](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0645-set-mismatch) |
@@ -163,18 +163,18 @@ A collection of LeetCode questions to ace the coding interview!
 ## Divide and Conquer
 |  |
 | ------- |
-| [0169-majority-element](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0169-majority-element) |
+| [0169-majority-element](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0169-majority-element) |
 ## Sorting
 |  |
 | ------- |
-| [0075-sort-colors](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0075-sort-colors) |
-| [0088-merge-sorted-array](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0088-merge-sorted-array) |
-| [0169-majority-element](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0169-majority-element) |
-| [0217-contains-duplicate](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0217-contains-duplicate) |
-| [0268-missing-number](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0268-missing-number) |
+| [0075-sort-colors](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0088-merge-sorted-array) |
+| [0169-majority-element](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0414-third-maximum-number) |
 | [0645-set-mismatch](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0645-set-mismatch) |
-| [0977-squares-of-a-sorted-array](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0977-squares-of-a-sorted-array) |
+| [0977-squares-of-a-sorted-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1122-relative-sort-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1122-relative-sort-array) |
 | [1200-minimum-absolute-difference](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1200-minimum-absolute-difference) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
@@ -186,14 +186,14 @@ A collection of LeetCode questions to ace the coding interview!
 ## Counting
 |  |
 | ------- |
-| [0169-majority-element](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0169-majority-element) |
+| [0169-majority-element](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0169-majority-element) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 ## Dynamic Programming
 |  |
 | ------- |
-| [0118-pascals-triangle](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0118-pascals-triangle) |
-| [0119-pascals-triangle-ii](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0119-pascals-triangle-ii) |
-| [0121-best-time-to-buy-and-sell-stock](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0118-pascals-triangle](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0118-pascals-triangle) |
+| [0119-pascals-triangle-ii](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0119-pascals-triangle-ii) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Greedy
 |  |
 | ------- |
@@ -205,17 +205,17 @@ A collection of LeetCode questions to ace the coding interview!
 ## Math
 |  |
 | ------- |
-| [0009-palindrome-number](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0009-palindrome-number) |
-| [0066-plus-one](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0066-plus-one) |
+| [0009-palindrome-number](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0009-palindrome-number) |
+| [0066-plus-one](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0069-sqrtx) |
-| [0268-missing-number](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0268-missing-number) |
+| [0268-missing-number](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0268-missing-number) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Prefix Sum
 |  |
 | ------- |
-| [0724-find-pivot-index](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0724-find-pivot-index) |
+| [0724-find-pivot-index](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1480-running-sum-of-1d-array) |
 ## Matrix
 |  |
@@ -291,7 +291,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- |
 | [0035-search-insert-position](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0069-sqrtx) |
-| [0268-missing-number](https://github.com/yuvia2810-cmyk/LEET-CODE-DSA/tree/master/0268-missing-number) |
+| [0268-missing-number](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0704-binary-search) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Heap (Priority Queue)
