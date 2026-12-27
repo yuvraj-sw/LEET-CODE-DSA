@@ -268,6 +268,7 @@ Browse by topic below.
 | [0035-search-insert-position](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0704-binary-search) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Heap (Priority Queue)
@@ -279,4 +280,8 @@ Browse by topic below.
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0069-sqrtx) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
