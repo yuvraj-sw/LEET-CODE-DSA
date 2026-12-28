@@ -93,6 +93,7 @@ Browse by topic below.
 | [0704-binary-search](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0724-find-pivot-index) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0896-monotonic-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0896-monotonic-array) |
 | [0941-valid-mountain-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0941-valid-mountain-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0977-squares-of-a-sorted-array) |
@@ -275,6 +276,7 @@ Browse by topic below.
 | [0374-guess-number-higher-or-lower](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0374-guess-number-higher-or-lower) |
 | [0704-binary-search](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Heap (Priority Queue)
 |  |
@@ -290,4 +292,8 @@ Browse by topic below.
 | ------- |
 | [0278-first-bad-version](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0374-guess-number-higher-or-lower) |
+## Ternary Search
+|  |
+| ------- |
+| [0852-peak-index-in-a-mountain-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 <!---LeetCode Topics End-->
