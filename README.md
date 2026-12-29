@@ -114,6 +114,7 @@ Browse by topic below.
 | [1480-running-sum-of-1d-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
+| [1539-kth-missing-positive-number](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1539-kth-missing-positive-number) |
 | [1598-crawler-log-folder](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1598-crawler-log-folder) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1672-richest-customer-wealth](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1672-richest-customer-wealth) |
@@ -288,6 +289,7 @@ Browse by topic below.
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1539-kth-missing-positive-number](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1539-kth-missing-positive-number) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
