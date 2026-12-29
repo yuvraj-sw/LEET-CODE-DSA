@@ -84,6 +84,7 @@ Browse by topic below.
 | [0268-missing-number](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0414-third-maximum-number) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0485-max-consecutive-ones) |
 | [0496-next-greater-element-i](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0496-next-greater-element-i) |
@@ -136,6 +137,7 @@ Browse by topic below.
 | [0169-majority-element](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0268-missing-number) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0496-next-greater-element-i) |
 | [0645-set-mismatch](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0645-set-mismatch) |
@@ -154,6 +156,7 @@ Browse by topic below.
 | [0217-contains-duplicate](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0414-third-maximum-number) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0645-set-mismatch](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0645-set-mismatch) |
 | [0977-squares-of-a-sorted-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1122-relative-sort-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1122-relative-sort-array) |
