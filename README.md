@@ -116,6 +116,7 @@ Browse by topic below.
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
 | [1539-kth-missing-positive-number](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1539-kth-missing-positive-number) |
 | [1598-crawler-log-folder](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1598-crawler-log-folder) |
+| [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1672-richest-customer-wealth](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1672-richest-customer-wealth) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
@@ -167,6 +168,7 @@ Browse by topic below.
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1502-can-make-arithmetic-progression-from-sequence](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1502-can-make-arithmetic-progression-from-sequence) |
+| [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1636-sort-array-by-increasing-frequency) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 ## Counting
@@ -290,6 +292,7 @@ Browse by topic below.
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1539-kth-missing-positive-number](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1539-kth-missing-positive-number) |
+| [1608-special-array-with-x-elements-greater-than-or-equal-x](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1608-special-array-with-x-elements-greater-than-or-equal-x) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
