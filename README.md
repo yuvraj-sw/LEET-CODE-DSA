@@ -2,7 +2,7 @@
 
 My LeetCode solutions, mainly in C++, with one folder per problem.
 
-![Solved](https://img.shields.io/badge/Solved-77-blue?style=flat-square&logo=leetcode) ![Goal](https://img.shields.io/badge/Goal-150-orange?style=flat-square)
+![Solved](https://img.shields.io/badge/Solved-83-blue?style=flat-square&logo=leetcode) ![Goal](https://img.shields.io/badge/Goal-150-orange?style=flat-square)
 
 Browse by topic below.
 
