@@ -13,6 +13,7 @@ Browse by topic below.
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0020-valid-parentheses) |
 | [0205-isomorphic-strings](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/main/0205-isomorphic-strings/) | Easy |
+| [0392-is-subsequence](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/main/0392-is-subsequence/) | Easy |
 | [0844-backspace-string-compare](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -51,6 +52,7 @@ Browse by topic below.
 | [0160-intersection-of-two-linked-lists](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0283-move-zeroes) |
+| [0392-is-subsequence](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/main/0392-is-subsequence/) | Easy |
 | [0844-backspace-string-compare](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0977-squares-of-a-sorted-array) |
@@ -188,6 +190,7 @@ Browse by topic below.
 | [0118-pascals-triangle](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0392-is-subsequence](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/main/0392-is-subsequence/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
