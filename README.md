@@ -12,6 +12,7 @@ Browse by topic below.
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0020-valid-parentheses) |
+| [0125-valid-palindrome](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/main/0125-valid-palindrome/) | Easy |
 | [0205-isomorphic-strings](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/main/0205-isomorphic-strings/) | Easy |
 | [0290-word-pattern](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/main/0290-word-pattern/) | Easy |
 | [0383-ransom-note](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/main/0383-ransom-note/) | Easy |
@@ -50,6 +51,7 @@ Browse by topic below.
 | [0027-remove-element](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0088-merge-sorted-array) |
+| [0125-valid-palindrome](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/main/0125-valid-palindrome/) | Easy |
 | [0141-linked-list-cycle](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0234-palindrome-linked-list](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0234-palindrome-linked-list) |
