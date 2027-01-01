@@ -13,6 +13,7 @@ Browse by topic below.
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0020-valid-parentheses) |
 | [0205-isomorphic-strings](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/main/0205-isomorphic-strings/) | Easy |
+| [0290-word-pattern](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/main/0290-word-pattern/) | Easy |
 | [0392-is-subsequence](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/main/0392-is-subsequence/) | Easy |
 | [0844-backspace-string-compare](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1021-remove-outermost-parentheses) |
@@ -145,6 +146,7 @@ Browse by topic below.
 | [0205-isomorphic-strings](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/main/0205-isomorphic-strings/) | Easy |
 | [0217-contains-duplicate](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0268-missing-number) |
+| [0290-word-pattern](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/main/0290-word-pattern/) | Easy |
 | [0442-find-all-duplicates-in-an-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0496-next-greater-element-i) |
