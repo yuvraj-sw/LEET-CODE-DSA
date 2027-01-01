@@ -9,9 +9,10 @@ Browse by topic below.
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## String
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0020-valid-parentheses](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0020-valid-parentheses) |
+| [0205-isomorphic-strings](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/main/0205-isomorphic-strings/) | Easy |
 | [0844-backspace-string-compare](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -20,8 +21,8 @@ Browse by topic below.
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [2390-removing-stars-from-a-string](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/2390-removing-stars-from-a-string) |
 ## Stack
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0020-valid-parentheses](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0020-valid-parentheses) |
 | [0155-min-stack](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0225-implement-stack-using-queues) |
@@ -40,8 +41,8 @@ Browse by topic below.
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2390-removing-stars-from-a-string](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/2390-removing-stars-from-a-string) |
 ## Two Pointers
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0075-sort-colors) |
@@ -55,8 +56,8 @@ Browse by topic below.
 | [0977-squares-of-a-sorted-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0977-squares-of-a-sorted-array) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 ## Simulation
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0682-baseball-game](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0844-backspace-string-compare) |
 | [1441-build-an-array-with-stack-operations](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1441-build-an-array-with-stack-operations) |
@@ -66,8 +67,8 @@ Browse by topic below.
 | [2073-time-needed-to-buy-tickets](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/2073-time-needed-to-buy-tickets) |
 | [2390-removing-stars-from-a-string](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/2390-removing-stars-from-a-string) |
 ## Array
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0001-two-sum](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0027-remove-element) |
@@ -127,18 +128,19 @@ Browse by topic below.
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 ## Bit Manipulation
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0136-single-number](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0268-missing-number) |
 | [0645-set-mismatch](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0645-set-mismatch) |
 ## Hash Table
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0001-two-sum](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0001-two-sum) |
 | [0141-linked-list-cycle](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0169-majority-element) |
+| [0205-isomorphic-strings](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/main/0205-isomorphic-strings/) | Easy |
 | [0217-contains-duplicate](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0217-contains-duplicate) |
 | [0268-missing-number](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0268-missing-number) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -148,12 +150,12 @@ Browse by topic below.
 | [1122-relative-sort-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1122-relative-sort-array) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1636-sort-array-by-increasing-frequency) |
 ## Divide and Conquer
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0169-majority-element](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0169-majority-element) |
 ## Sorting
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0075-sort-colors](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0169-majority-element) |
@@ -175,28 +177,28 @@ Browse by topic below.
 | [2089-find-target-indices-after-sorting-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 ## Counting
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0169-majority-element](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0169-majority-element) |
 | [2148-count-elements-with-strictly-smaller-and-greater-elements](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/2148-count-elements-with-strictly-smaller-and-greater-elements) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 ## Dynamic Programming
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0118-pascals-triangle](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0119-pascals-triangle-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 ## Greedy
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0605-can-place-flowers](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0605-can-place-flowers) |
 ## Sliding Window
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0643-maximum-average-subarray-i](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0643-maximum-average-subarray-i) |
 ## Math
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0009-palindrome-number](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0069-sqrtx) |
@@ -206,35 +208,35 @@ Browse by topic below.
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Prefix Sum
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0724-find-pivot-index](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1480-running-sum-of-1d-array) |
 ## Matrix
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1672-richest-customer-wealth](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1672-richest-customer-wealth) |
 ## Design
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0155-min-stack](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0933-number-of-recent-calls](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0933-number-of-recent-calls) |
 ## Monotonic Stack
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0496-next-greater-element-i](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0496-next-greater-element-i) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 ## Bracket Sequences
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [1021-remove-outermost-parentheses](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1021-remove-outermost-parentheses) |
 ## Queue
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0225-implement-stack-using-queues](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0232-implement-queue-using-stacks) |
 | [0933-number-of-recent-calls](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0933-number-of-recent-calls) |
@@ -242,19 +244,19 @@ Browse by topic below.
 | [1823-find-the-winner-of-the-circular-game](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2073-time-needed-to-buy-tickets](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/2073-time-needed-to-buy-tickets) |
 ## Data Stream
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0933-number-of-recent-calls](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0933-number-of-recent-calls) |
 ## Recursion
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0206-reverse-linked-list) |
 | [0234-palindrome-linked-list](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0234-palindrome-linked-list) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Linked List
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0141-linked-list-cycle) |
@@ -265,24 +267,24 @@ Browse by topic below.
 | [0876-middle-of-the-linked-list](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0876-middle-of-the-linked-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 ## Floyd's Cycle Finding Algorithm
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0141-linked-list-cycle) |
 ## Counting Sort
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [1122-relative-sort-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1122-relative-sort-array) |
 ## Quicksort
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [1122-relative-sort-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1122-relative-sort-array) |
 ## Bubble Sort
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [1122-relative-sort-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1122-relative-sort-array) |
 ## Binary Search
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0035-search-insert-position](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0268-missing-number) |
@@ -300,21 +302,21 @@ Browse by topic below.
 | [2089-find-target-indices-after-sorting-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 ## Heap (Priority Queue)
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Newton's Method
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0069-sqrtx](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0069-sqrtx) |
 ## Interactive
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0278-first-bad-version](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0374-guess-number-higher-or-lower) |
 ## Ternary Search
-|  |
-| ------- |
+| Problem Name | Difficulty |
+| ------- | ------- |
 | [0852-peak-index-in-a-mountain-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0852-peak-index-in-a-mountain-array) |
 <!---LeetCode Topics End-->
