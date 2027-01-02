@@ -17,6 +17,7 @@ Browse by topic below.
 | [0290-word-pattern](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/main/0290-word-pattern/) | Easy |
 | [0383-ransom-note](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/main/0383-ransom-note/) | Easy |
 | [0392-is-subsequence](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/main/0392-is-subsequence/) | Easy |
+| [0409-longest-palindrome](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/main/0409-longest-palindrome/) | Easy |
 | [0844-backspace-string-compare](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -153,6 +154,7 @@ Browse by topic below.
 | [0268-missing-number](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0268-missing-number) |
 | [0290-word-pattern](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/main/0290-word-pattern/) | Easy |
 | [0383-ransom-note](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/main/0383-ransom-note/) | Easy |
+| [0409-longest-palindrome](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/main/0409-longest-palindrome/) | Easy |
 | [0442-find-all-duplicates-in-an-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0496-next-greater-element-i](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0496-next-greater-element-i) |
@@ -205,6 +207,7 @@ Browse by topic below.
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0409-longest-palindrome](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/main/0409-longest-palindrome/) | Easy |
 | [0605-can-place-flowers](https://github.com/yuvraj-sw/LEET-CODE-DSA/tree/master/0605-can-place-flowers) |
 ## Sliding Window
 | Problem Name | Difficulty |
